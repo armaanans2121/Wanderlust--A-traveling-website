@@ -1,0 +1,122 @@
+/* body{
+    background-color: pink;
+} */
+
+.navbar {
+    background-color: white;
+    height: 5rem;
+}
+
+.fa-compass {
+    color:rgb(201, 67, 67);
+    font-size: 2rem;
+}
+
+.nav-link {
+     color: #222222 !important;
+}
+
+footer {
+    background: #f7f7f7;
+    border-top: 1px solid #ddd;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+}
+
+.f-info {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+
+    font-size: 0.9rem;
+    color: #444;
+}
+
+/* Links */
+.f-info-links a {
+    text-decoration: none;
+    color: #222;
+    margin: 0 0.4rem;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+/* Social icons */
+.f-info-social {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.3rem;
+}
+
+.f-info-social i {
+    cursor: pointer;
+    color: #555;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.f-info-social i:hover {
+    color: #000;
+    transform: scale(1.1);
+}
+
+.listings-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+}
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Image */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Card body */
+.card-body {
+    padding: 1rem 1.2rem;
+}
+
+/* Title */
+.card-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+/* Description */
+.card-text {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Price */
+.card-text strong {
+    color: #198754;
+    font-size: 1rem;
+}
+
+/* Button */
+.card .btn {
+    margin-top: 0.5rem;
+    width: 100%;
+    border-radius: 6px;
+}
